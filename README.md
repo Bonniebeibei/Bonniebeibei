@@ -1,5 +1,7 @@
-### Hi there 👋
-
-🌱 I’m [Jiabei Cheng](https://bonniebeibei.github.io/jiabeicheng.github.io/), a PhD candidate at Shanghai Jiao Tong University developing AI models for single-cell biology and AI agents to automate research workflows.
-
-![Profile views](https://komarev.com/ghpvc/?username=Bonniebeibei&label=Profile%20views&color=2da44e&style=flat) [![Stars](https://img.shields.io/github/stars/Bonniebeibei?style=flat&label=Stars&color=e3b341&logo=github)](https://github.com/Bonniebeibei?tab=repositories&sort=stargazers)
+<h3 align="center">Hi there 👋 &nbsp;I’m <a href="https://bonniebeibei.github.io/jiabeicheng.github.io/">Jiabei Cheng</a> 🐰</h3>
+<p align="center">PhD candidate &nbsp;·&nbsp; Shanghai Jiao Tong University</p>
+<p align="center">I build AI models for <strong>single-cell biology</strong><br />and <strong>AI agents</strong> to automate research workflows.</p>
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Bonniebeibei&amp;label=Profile%20views&amp;color=b84e77&amp;style=flat" />&nbsp;
+  <a href="https://github.com/Bonniebeibei?tab=repositories&amp;sort=stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Bonniebeibei?style=flat&amp;label=Stars&amp;color=a3daca&amp;logo=github&amp;labelColor=555555" /></a>
+</p>
